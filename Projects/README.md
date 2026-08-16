@@ -29,3 +29,4 @@ Cybersecurity-Journey/
 git clone [https://github.com/ayushi4tech/Cybersecurity-Journey.git](https://github.com/ayushi4tech/Cybersecurity-Journey.git)
 cd Cybersecurity-Journey/Projects/Log-Analyzer
 
+Run the script with a sample log file:
