@@ -19,14 +19,40 @@ Cybersecurity-Journey/
         ├── log_analyzer.py      # Main Python script
         ├── sample_logs.txt      # Sample authentication logs for testing
         └── security_report.txt  # Automatically generated incident report
-🛠️ Prerequisites
->>> Python 3.x installed on your machine.
+```
+🛠️ Prerequisites :
+* Python 3.x installed on your machine.
+  
+⚙️ How to Use & User Manual
 
-⚙️ How to Use & Roadmap :
 1. Clone the repository:
 
-
-git clone [https://github.com/ayushi4tech/Cybersecurity-Journey.git](https://github.com/ayushi4tech/Cybersecurity-Journey.git)
+```
+git clone https://github.com/ayushi4tech/Cybersecurity-Journey.git
 cd Cybersecurity-Journey/Projects/Log-Analyzer
+```
+2. Run the script with a log file:
+```
+python3 log_analyzer.py <log_file.txt>
+```
+3. Open and view the generated report:
 
-Run the script with a sample log file:
+To view the report directly in your terminal, run:
+
+```
+cat security_report.txt
+```
+Or open it using a text editor like nano:
+
+```
+nano security_report.txt
+```
+(Press Ctrl + X to exit the viewer when you are done).
+
+🗺️ Future Roadmap
+
+[ ] Add support for parsing different log formats (e.g., Apache/Nginx web server logs).
+
+[ ] Implement JSON export functionality for integration with SIEM tools.
+
+[ ] Add automated severity scoring based on failed attempt thresholds.
