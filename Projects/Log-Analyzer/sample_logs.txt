@@ -1,0 +1,9 @@
+2026-08-16 08:01:12 INFO System startup completed successfully.
+2026-08-16 08:15:22 WARN Failed password for root from 203.0.113.42 port 22
+2026-08-16 08:15:24 WARN Failed password for root from 203.0.113.42 port 22
+2026-08-16 08:18:02 INFO Accepted publickey for admin from 192.168.1.50 port 54321
+2026-08-16 08:20:11 WARN Failed password for invalid user admin from 198.51.100.15 port 45123
+2026-08-16 08:20:13 WARN Failed password for invalid user admin from 198.51.100.15 port 45125
+2026-08-16 08:25:00 INFO Connection closed by authenticating user alice 192.168.1.88
+2026-08-16 08:30:44 WARN Failed password for root from 203.0.113.42 port 22
+2026-08-16 08:35:01 WARN Failed password for postgres from 10.0.0.99 port 3389

@@ -1,0 +1,12 @@
+========================================
+         AUTOMATED SECURITY REPORT
+========================================
+Scan Timestamp: 2026-08-16 21:54:10.228966
+File Analyzed: sample_logs.txt
+Total Failed Logins: 6
+----------------------------------------
+Attacker IPs and Individual Attempt Counts:
+  [!] IP: 203.0.113.42 | Failed Attempts: 3
+  [!] IP: 198.51.100.15 | Failed Attempts: 2
+  [!] IP: 10.0.0.99 | Failed Attempts: 1
+========================================
